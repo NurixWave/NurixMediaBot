@@ -20,10 +20,10 @@
 ## 🚀 What is NurixMediaBot
 
 **NurixMediaBot** is a media assistant that lives inside Telegram. It is much more than a downloader:
-it downloads video, audio and photos from **200+ platforms**, finds a song from a video, voice,
-humming or lyrics, and edits media like a mini-studio — effects, AI subtitles, trimming, video
-notes — all in one chat. No ads, no registration, no app install. Every feature is available to
-every user.
+it downloads video, audio and photos from **200+ platforms**, finds the song in a video or voice
+message, and edits media like a mini-studio: effects, trimming, video notes. A built-in mini app keeps
+your files, playlists and a music player in one place. No registration, nothing to install, no forced
+channel subscriptions. Core features are open to everyone.
 
 **Try it now → [t.me/NurixMediaBot](https://t.me/NurixMediaBot)**
 
@@ -40,7 +40,6 @@ every user.
 
 ### 🎶 Find music
 - **Identify a song** from a video, audio or voice message (Shazam recognition).
-- **Search by humming or voice** — hum the melody, the bot finds the track (speech-to-text).
 - **Search by lyrics** — send a line from the song.
 - **Search by name** across Spotify, Deezer, SoundCloud, JioSaavn and YouTube with a fallback
   download chain.
@@ -53,7 +52,6 @@ every user.
 - **Format:** convert to GIF, compress to 720p/480p, crop 1:1 / 9:16 / 16:9, mirror, rotate.
 - **Motion:** speed 0.5x–2x, reverse, boomerang.
 - **More:** replace audio, capture a frame, overlay text.
-- **AI subtitles** — speech recognition (Whisper) burns ready subtitles into the video with one tap.
 - **Audio effects:** bass boost, nightcore, slowed, lo-fi, 8D.
 - **Trim** audio/video to any time range (`00:10 - 00:30`).
 - **Video notes (circles):** turn a short video into a Telegram round video note — and back.
@@ -68,8 +66,8 @@ every user.
 ## ❓ FAQ
 
 <details>
-<summary><b>Are there ads or registration?</b></summary>
-No. Open the bot in Telegram and use it — every feature is available to every user.
+<summary><b>Do I need to register or subscribe to channels?</b></summary>
+No. Open the bot in Telegram and use it. Core features are open to everyone, with no forced channel subscriptions.
 </details>
 
 <details>
@@ -79,12 +77,7 @@ Send the TikTok link to the bot — it returns the video without the watermark, 
 
 <details>
 <summary><b>How do I find a song from a video?</b></summary>
-Send the video/audio/voice to the bot — it identifies the track and returns the title, artist and download links. You can also hum the melody or send a line of lyrics.
-</details>
-
-<details>
-<summary><b>How do I add subtitles to a video?</b></summary>
-Tap “⚙️ Process” under the video → “💬 Subtitles”. Whisper recognizes the speech and burns the subtitles in automatically.
+Send the video/audio/voice to the bot — it identifies the track and returns the title, artist and download links. You can also send a line of lyrics.
 </details>
 
 <details>
@@ -97,9 +90,10 @@ English, Russian and Uzbek. Works on any device with Telegram (iOS, Android, Win
 ## 🚀 Что такое NurixMediaBot
 
 **NurixMediaBot** — медиа-ассистент в Telegram. Это гораздо больше, чем скачиватель: он загружает
-видео, аудио и фото с **200+ платформ**, находит песню по видео, голосу, напеву или тексту и
-обрабатывает медиа как мини-студия — эффекты, ИИ-субтитры, обрезка, видео-кружки — всё в одном
-чате. Без рекламы, без регистрации, без установки приложений. Все возможности доступны каждому.
+видео, аудио и фото с **200+ платформ**, находит песню из видео или голосового и обрабатывает медиа
+как мини-студия: эффекты, обрезка, видео-кружки. Во встроенном мини-приложении лежат ваши файлы,
+плейлисты и проигрыватель. Без регистрации, установки и обязательных подписок на каналы. Основные
+возможности доступны каждому.
 
 **Попробовать → [t.me/NurixMediaBot](https://t.me/NurixMediaBot)**
 
@@ -115,7 +109,6 @@ English, Russian and Uzbek. Works on any device with Telegram (iOS, Android, Win
 
 ### 🎶 Поиск музыки
 - **Распознавание песни** из видео, аудио или голосового (Shazam).
-- **Поиск напевом или голосом** — напойте мелодию, бот найдёт трек.
 - **Поиск по тексту песни** — пришлите строчку из песни.
 - **Поиск по названию** через Spotify, Deezer, SoundCloud, JioSaavn и YouTube.
 - **Топ музыки по регионам**, **похожие треки**, **тексты песен**, клипы и расширенные метаданные.
@@ -126,7 +119,6 @@ English, Russian and Uzbek. Works on any device with Telegram (iOS, Android, Win
 - **Формат:** в GIF, сжатие 720p/480p, кадрирование 1:1 / 9:16 / 16:9, зеркало, повороты.
 - **Движение:** скорость 0.5x–2x, реверс, бумеранг.
 - **И ещё:** замена звука, кадр из видео, текст на видео.
-- **Субтитры через ИИ** — Whisper распознаёт речь и вжигает субтитры одной кнопкой.
 - **Аудио-эффекты:** bass boost, nightcore, slowed, lo-fi, 8D.
 - **Обрезка** аудио/видео по диапазону времени (`00:10 - 00:30`).
 - **Видео-кружки:** короткое видео → кружок Telegram — и обратно.
